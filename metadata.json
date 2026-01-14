@@ -1,0 +1,5 @@
+{
+  "name": "DM Scape",
+  "description": "A retro MMORPG-styled Dungeon Master assistant featuring initiative tracking and a dice-rolling chat log.",
+  "requestFramePermissions": []
+}
